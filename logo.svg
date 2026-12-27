@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs>
+<clipPath id="t"><rect width="512" height="512" rx="116"/></clipPath>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a4a"/><stop offset="1" stop-color="#1b1033"/></linearGradient>
+<linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb35c"/><stop offset=".55" stop-color="#ffd98a"/><stop offset="1" stop-color="#fff4d2"/></linearGradient>
+<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="250" y1="366" x2="190" y2="512"><stop offset="0" stop-color="#ffdf9a"/><stop offset="1" stop-color="#f27d4e"/></linearGradient>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a68"/><stop offset="1" stop-color="#4d2c63"/></linearGradient>
+<radialGradient id="g" gradientUnits="userSpaceOnUse" cx="244" cy="250" r="250"><stop offset="0" stop-color="#ffab5e" stop-opacity=".42"/><stop offset="1" stop-color="#ffab5e" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#t)"><rect width="512" height="512" fill="url(#b)"/><rect y="366" width="512" height="146" fill="#150b29"/><rect width="512" height="512" fill="url(#g)"/>
+<path d="M160 366H312L262 540H-14Z" fill="url(#s)"/>
+<rect x="160" y="76" width="152" height="290" rx="4" fill="url(#d)"/>
+<path d="M312 76L420 112V420L312 366Z" fill="url(#l)"/><circle cx="396" cy="264" r="10" fill="#ffe2a6"/></g></svg>
